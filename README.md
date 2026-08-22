@@ -168,47 +168,6 @@ Recommended evaluation workflow:
 
 ---
 
-## Configuration
-
-The main runtime settings are:
-
-- `OPENAI_API_KEY`: API key used for embeddings and optional LLM features
-- `OPENAI_EMBEDDING_MODEL`: embedding model used during indexing and retrieval
-- `OPENAI_LLM_MODEL`: LLM used for query rewriting and recommendation explanations
-- `OPENAI_BASE_URL`: base URL for OpenAI-compatible APIs
-- `CHROMA_DB_DIR`: local ChromaDB persistence directory
-- `CHROMA_COLLECTION`: ChromaDB collection name
-- `DATA_DIR`: local directory for uploads and demo data
-- `USE_PDF_VISION`: enables vision-assisted PDF handling when supported
-- `OPENAI_VISION_MODEL`: model used for PDF vision workflows when enabled
-
----
-
-## Project Structure
-
-```text
-src/
-  config.py
-  ingestion/
-  recommendation/
-  storage/
-  ui/
-app.py
-tests/
-  ingestion/
-  recommendation/
-  storage/
-  ui/
-```
-
-- `src/ingestion/`: loading, parsing, and chunking source files
-- `src/recommendation/`: retrieval, reranking, query rewriting, explanation, and recommendation orchestration
-- `src/storage/`: Chroma-backed vector storage abstractions
-- `src/ui/`: Streamlit tabs, dialogs, rendering, and file actions
-- `app.py`: Streamlit entrypoint and top-level tab orchestration
-
----
-
 ## Demo
 
 What the user sees after opening the app (on http://localhost:8501):
@@ -258,10 +217,7 @@ We have 5 recommendations. The picture above shows that the top recommendations 
 ## Notes
 
 - This is a local application intended to run on a single machine.
-- Indexed files remain local, and ChromaDB persistence is stored locally.
-- The current project setup is **uv-based**, not Docker-based.
-- The app is best understood as a **semantic retrieval and recommendation hybrid** rather than a pure generative assistant or a keyword-only search tool.
 - Recommendation ranking is intentionally **deterministic**. LLMs are used only for optional query rewriting and result explanation.
-- `data/` is the folder that stores uploaded content
+- `data/` is the folder that stores uploaded content.
 - `chroma_db/` stores local vector persistence.
 - This project was completed as a final project for the **Recommender Systems course** in the **Big Data Technologies** master's program at **Sofia University**.
