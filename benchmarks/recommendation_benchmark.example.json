@@ -1,0 +1,48 @@
+{
+  "queries": [
+    {
+      "query": "I need notes about evaluating recommender systems and recommendation quality.",
+      "relevant_file_names": [
+        "recommender_evaluation_notes.md",
+        "ranking_metrics_summary.md",
+        "evaluation_overview.pdf"
+      ]
+    },
+    {
+      "query": "I am revising the Hadoop ecosystem and related big data infrastructure concepts.",
+      "relevant_file_names": [
+        "hadoop_ecosystem_overview.md",
+        "hdfs_mapreduce_yarn_notes.md",
+        "distributed_data_processing_summary.md",
+        "hadoop_setup_example.py"
+      ]
+    },
+    {
+      "query": "I am studying knowledge graphs, linked data, and semantic annotations.",
+      "relevant_file_names": [
+        "knowledge_graphs_intro.md",
+        "linked_data_notes.md",
+        "semantic_annotations_summary.md",
+        "knowledge_graph_schema.pdf"
+      ]
+    },
+    {
+      "query": "I am revising transformers, large language models, and how word embeddings connect to them.",
+      "relevant_file_names": [
+        "transformers_and_llms.md",
+        "word_embeddings_to_language_models.md",
+        "llm_foundations_notes.md",
+        "embedding_demo.py"
+      ]
+    },
+    {
+      "query": "I am revising named entity recognition and entity linking.",
+      "relevant_file_names": [
+        "named_entity_recognition_notes.md",
+        "entity_linking_summary.md",
+        "semantic_enrichment_examples.md",
+        "ner_pipeline_example.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[project]
+name = "personal-knowledge-recommender"
+version = "0.1.0"
+description = "A local-first app that indexes your personal files and recommends the most relevant notes, documents, and code for a query."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "llama-index-embeddings-openai>=0.6.0",
+    "llama-index-llms-openai>=0.7.9",
+    "llama-index-node-parser-chonkie>=0.1.2",
+    "llama-index-readers-docling>=0.4.2",
+    "python-dotenv>=1.2.2",
+    "streamlit>=1.58.0",
+    "tree-sitter>=0.25.2",
+    "tree-sitter-language-pack>=1.8.1",
+]
+
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.6.0",
+    "pytest>=9.0.3",
+    "pytest-mock>=3.15.1",
+    "ruff>=0.15.15",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.uv.workspace]
+members = ["."]
