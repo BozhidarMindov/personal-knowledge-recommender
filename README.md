@@ -248,12 +248,11 @@ We have 5 recommendations. The picture above shows that the top recommendations 
 ## Future Improvements
 
 - Add recommendation filters for file type, source kind, and recency
-- Build a small evaluation benchmark with representative queries and expected relevant files
 - Support more embedding and LLM providers through the existing abstraction layers
 - Add proper index management so users can edit or delete already ingested files from the database
-- Add better index management for deleting, refreshing, and selectively reindexing sources
 - Add support for agentic workflows
 - Add support for other embedding or LLM providers (other than **OpenAI**, which the app currently uses)
+
 ---
 
 ## Notes
